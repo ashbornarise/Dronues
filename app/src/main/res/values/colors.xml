@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fond principal -->
+    <color name="background_dark">#0A0F1E</color>
+    <color name="panel_dark">#0D1526</color>
+
+    <!-- Accents principaux -->
+    <color name="accent_blue">#3D5AFE</color>
+    <color name="accent_cyan">#00E5FF</color>
+    <color name="accent_yellow">#FFD600</color>
+    <color name="accent_orange">#FF6D00</color>
+
+    <!-- Boutons -->
+    <color name="arm_green">#00C853</color>
+    <color name="disarm_red">#B71C1C</color>
+    <color name="takeoff_green">#1B5E20</color>
+    <color name="land_orange">#E65100</color>
+
+    <!-- Neutres -->
+    <color name="neutral_dark">#1A2744</color>
+    <color name="neutral_border">#1A2F55</color>
+    <color name="panel_stroke">#1E3A6E</color>
+
+    <!-- Texte -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8899AA</color>
+    <color name="text_muted">#667788</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Alertes -->
+    <color name="alert_red">#FF1744</color>
+    <color name="alert_amber">#FFD600</color>
+
+    <!-- Thème Material -->
+    <color name="colorPrimary">#3D5AFE</color>
+    <color name="colorPrimaryDark">#1A2744</color>
+    <color name="colorAccent">#00E5FF</color>
+</resources>

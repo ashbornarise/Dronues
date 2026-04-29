@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"c:/Users/agbal/OneDrive/Documents/GitHub/Dronues/app/src/main/java/com/dronecontroller/network\")",
+      "Bash(mkdir -p \"c:/Users/agbal/OneDrive/Documents/GitHub/Dronues/app/src/main/java/com/dronecontroller/ui\")",
+      "Bash(mkdir -p \"c:/Users/agbal/OneDrive/Documents/GitHub/Dronues/app/src/main/java/com/dronecontroller/model\")",
+      "Bash(mkdir -p \"c:/Users/agbal/OneDrive/Documents/GitHub/Dronues/app/src/main/res/layout\")",
+      "Bash(mkdir -p \"c:/Users/agbal/OneDrive/Documents/GitHub/Dronues/app/src/main/res/values\")",
+      "Bash(java -version)",
+      "Read(//c/Program Files/Android/Android Studio/jbr/bin/**)",
+      "Read(//c/Program Files/**)",
+      "Bash(export JAVA_HOME=\"$JAVA_HOME_PATH\")",
+      "Bash(export ANDROID_HOME=\"$ANDROID_SDK\")",
+      "Bash(export PATH=\"$JAVA_HOME_PATH/bin:$PATH\")",
+      "Bash(export JAVA_HOME=\"/c/Program Files/Android/Android Studio/jbr\")",
+      "Bash(export PATH=\"$JAVA_HOME/bin:$PATH\")",
+      "Bash(keytool -genkeypair -v -keystore /c/Users/agbal/OneDrive/Documents/GitHub/Dronues/dronues-release.keystore -alias dronues -keyalg RSA -keysize 2048 -validity 10000 -storepass dronues2024 -keypass dronues2024 -dname 'CN=Dronues, OU=Drone, O=DroneControl, L=Lome, S=Togo, C=TG')",
+      "Bash(\"/c/Users/agbal/AppData/Local/Android/Sdk/platform-tools/adb.exe\" devices *)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\agbal\\Desktop"
+    ]
+  }
+}

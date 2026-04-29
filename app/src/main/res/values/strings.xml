@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dronues Controller</string>
+
+    <!-- Titres -->
+    <string name="title_drone_ctrl">DRONE CTRL</string>
+    <string name="title_dronues">DRONUES</string>
+
+    <!-- Statut connexion -->
+    <string name="status_connected">CONNECTÉ</string>
+    <string name="status_disconnected">DÉCONNECTÉ</string>
+
+    <!-- Boutons -->
+    <string name="btn_arm">ARM</string>
+    <string name="btn_armed">ARMÉ ✓</string>
+    <string name="btn_disarm">DISARM</string>
+    <string name="btn_takeoff">DÉCOLLAGE ▲</string>
+    <string name="btn_land">ATTERRIR ▼</string>
+    <string name="btn_reset">RESET</string>
+
+    <!-- Modes -->
+    <string name="mode_manual">MANUEL</string>
+    <string name="mode_stabilized">STABILISÉ</string>
+
+    <!-- Jauges -->
+    <string name="gauge_battery">BATTERIE</string>
+    <string name="gauge_altitude">ALTITUDE</string>
+    <string name="gauge_speed">VITESSE</string>
+    <string name="gauge_signal">SIGNAL</string>
+
+    <!-- Labels joysticks -->
+    <string name="joystick_left">GAZ / LACET</string>
+    <string name="joystick_right">ROULIS / TANGAGE</string>
+
+    <!-- Unités -->
+    <string name="unit_percent">%</string>
+    <string name="unit_meters">m</string>
+    <string name="unit_kmh">km/h</string>
+
+    <!-- Barre d'info -->
+    <string name="label_dist">DIST</string>
+    <string name="label_temp">TEMP</string>
+    <string name="label_wind">VENT</string>
+    <string name="label_time">TEMPS</string>
+    <string name="label_storage_int">INT</string>
+    <string name="label_storage_card">CARD</string>
+
+    <!-- Dialogues -->
+    <string name="dialog_ip_title">IP de l\'ESP32</string>
+    <string name="dialog_connect">Connecter</string>
+    <string name="dialog_cancel">Annuler</string>
+</resources>

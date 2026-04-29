@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.dronecontroller.app-mergeDebugResources-34:/values-v18/values-v18.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\agbal\\.gradle\\caches\\8.14\\transforms\\7632e902ac53f519140266c7e6afa8b7\\transformed\\appcompat-1.6.1\\res\\values-v18\\values-v18.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "48",
+                        "endOffsets": "99"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vue de dessus d'un drone quadcopter en configuration X -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Bras avant-gauche -->
+    <path
+        android:pathData="M60,60 L25,25"
+        android:strokeColor="#3D5AFE"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"/>
+
+    <!-- Bras avant-droit -->
+    <path
+        android:pathData="M60,60 L95,25"
+        android:strokeColor="#3D5AFE"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"/>
+
+    <!-- Bras arrière-gauche -->
+    <path
+        android:pathData="M60,60 L25,95"
+        android:strokeColor="#3D5AFE"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"/>
+
+    <!-- Bras arrière-droit -->
+    <path
+        android:pathData="M60,60 L95,95"
+        android:strokeColor="#3D5AFE"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"/>
+
+    <!-- Corps central -->
+    <path
+        android:pathData="M52,52 L68,52 L68,68 L52,68 Z"
+        android:fillColor="#1A2744"
+        android:strokeColor="#3D5AFE"
+        android:strokeWidth="1.5"/>
+
+    <!-- Flèche direction (avant) -->
+    <path
+        android:pathData="M60,48 L56,56 L64,56 Z"
+        android:fillColor="#00E5FF"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="0.5"/>
+
+    <!-- Moteur avant-gauche -->
+    <circle
+        android:cx="25"
+        android:cy="25"
+        android:r="10"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="1.5"
+        android:fillColor="#0D1930"/>
+
+    <!-- Hélice avant-gauche -->
+    <path
+        android:pathData="M18,25 L32,25"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M25,18 L25,32"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"/>
+
+    <!-- Moteur avant-droit -->
+    <circle
+        android:cx="95"
+        android:cy="25"
+        android:r="10"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="1.5"
+        android:fillColor="#0D1930"/>
+
+    <!-- Hélice avant-droit -->
+    <path
+        android:pathData="M88,25 L102,25"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M95,18 L95,32"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"/>
+
+    <!-- Moteur arrière-gauche -->
+    <circle
+        android:cx="25"
+        android:cy="95"
+        android:r="10"
+        android:strokeColor="#FFD600"
+        android:strokeWidth="1.5"
+        android:fillColor="#0D1930"/>
+
+    <!-- Hélice arrière-gauche -->
+    <path
+        android:pathData="M18,95 L32,95"
+        android:strokeColor="#FFD600"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M25,88 L25,102"
+        android:strokeColor="#FFD600"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"/>
+
+    <!-- Moteur arrière-droit -->
+    <circle
+        android:cx="95"
+        android:cy="95"
+        android:r="10"
+        android:strokeColor="#FFD600"
+        android:strokeWidth="1.5"
+        android:fillColor="#0D1930"/>
+
+    <!-- Hélice arrière-droit -->
+    <path
+        android:pathData="M88,95 L102,95"
+        android:strokeColor="#FFD600"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M95,88 L95,102"
+        android:strokeColor="#FFD600"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"/>
+</vector>

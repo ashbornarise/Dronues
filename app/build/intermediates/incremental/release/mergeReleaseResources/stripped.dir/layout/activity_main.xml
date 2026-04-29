@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0F1E"
+    android:keepScreenOn="true">
+
+    <!-- ===== PANNEAU CENTRAL ===== -->
+    <LinearLayout
+        android:id="@+id/panelCenter"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingHorizontal="12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintWidth_percent="0.30">
+
+        <!-- Titre -->
+        <TextView
+            android:text="DRONE CTRL"
+            android:textColor="#3D5AFE"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"/>
+
+        <Space android:layout_width="0dp" android:layout_height="8dp"/>
+
+        <!-- Statut connexion -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_gravity="center">
+
+            <View
+                android:id="@+id/indicatorConnection"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:background="@drawable/bg_disconnected"/>
+
+            <TextView
+                android:id="@+id/tvConnectionStatus"
+                android:text="DÉCONNECTÉ"
+                android:textColor="#AAAAAA"
+                android:textSize="10sp"
+                android:layout_marginStart="6dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- IP cliquable -->
+        <TextView
+            android:id="@+id/tvIp"
+            android:text="192.168.4.1"
+            android:textColor="#3D5AFE"
+            android:textSize="11sp"
+            android:layout_gravity="center"
+            android:layout_marginTop="2dp"
+            android:paddingVertical="4dp"
+            android:paddingHorizontal="8dp"
+            android:background="@drawable/bg_ip_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <Space android:layout_width="0dp" android:layout_height="12dp"/>
+
+        <!-- Valeurs temps réel -->
+        <TextView
+            android:id="@+id/tvValues"
+            android:text="T:1000  R:1500  P:1500  Y:1500"
+            android:textColor="#00E5FF"
+            android:textSize="9sp"
+            android:fontFamily="monospace"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <Space android:layout_width="0dp" android:layout_height="16dp"/>
+
+        <!-- Bouton ARM -->
+        <Button
+            android:id="@+id/btnArm"
+            android:text="ARM"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_width="120dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:background="@drawable/btn_disarmed"/>
+
+        <Space android:layout_width="0dp" android:layout_height="8dp"/>
+
+        <!-- Bouton DISARM -->
+        <Button
+            android:id="@+id/btnDisarm"
+            android:text="DISARM"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_width="120dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:backgroundTint="#B71C1C"/>
+
+        <Space android:layout_width="0dp" android:layout_height="8dp"/>
+
+        <!-- Bouton RESET -->
+        <Button
+            android:id="@+id/btnReset"
+            android:text="RESET"
+            android:textColor="#FFFFFF"
+            android:layout_width="120dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:backgroundTint="#37474F"/>
+
+        <Space android:layout_width="0dp" android:layout_height="8dp"/>
+
+        <!-- Bouton MODE -->
+        <Button
+            android:id="@+id/btnMode"
+            android:text="MANUEL"
+            android:textColor="#FFFFFF"
+            android:textSize="10sp"
+            android:layout_width="120dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:backgroundTint="#1A237E"/>
+
+    </LinearLayout>
+
+    <!-- ===== JOYSTICK GAUCHE : Throttle + Yaw ===== -->
+    <com.dronecontroller.ui.JoystickView
+        android:id="@+id/joystickLeft"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/panelCenter"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="8dp"/>
+
+    <TextView
+        android:text="THROTTLE / YAW"
+        android:textColor="#3D5AFE"
+        android:textSize="9sp"
+        android:letterSpacing="0.15"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="@id/joystickLeft"
+        app:layout_constraintEnd_toEndOf="@id/joystickLeft"
+        app:layout_constraintTop_toBottomOf="@id/joystickLeft"
+        android:layout_marginTop="4dp"/>
+
+    <!-- ===== JOYSTICK DROIT : Roll + Pitch ===== -->
+    <com.dronecontroller.ui.JoystickView
+        android:id="@+id/joystickRight"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/panelCenter"
+        android:layout_marginEnd="16dp"
+        android:layout_marginStart="8dp"/>
+
+    <TextView
+        android:text="ROLL / PITCH"
+        android:textColor="#3D5AFE"
+        android:textSize="9sp"
+        android:letterSpacing="0.15"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="@id/joystickRight"
+        app:layout_constraintEnd_toEndOf="@id/joystickRight"
+        app:layout_constraintTop_toBottomOf="@id/joystickRight"
+        android:layout_marginTop="4dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

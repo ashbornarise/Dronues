@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.dronecontroller.app-mergeReleaseResources-34:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\agbal\\.gradle\\caches\\8.14\\transforms\\7632e902ac53f519140266c7e6afa8b7\\transformed\\appcompat-1.6.1\\res\\values-port\\values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}
